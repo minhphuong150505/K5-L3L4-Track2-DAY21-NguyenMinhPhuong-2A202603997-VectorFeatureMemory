@@ -1,8 +1,8 @@
 # Báo cáo Lab 21: tra giao dịch tương tự trong luồng phê duyệt thẻ
 
-Họ tên: _(điền)_ · MSSV: _(điền)_ · Mã học viên (`--team`): _(điền)_
+Họ tên: Nguyễn Minh Phương · MSSV: 2A202603997 · Mã học viên dự kiến (`--team`): `2A202603997`
 
-Máy đo: CPU _(điền)_, số lõi _(điền)_, RAM _(điền)_, hệ điều hành _(điền)_, compose dùng (`compose.yaml` hay thêm `compose.small.yaml`): _(điền)_
+Máy đo: Intel Core Ultra 5 125H, 18 CPU logic, tổng RAM hiển thị 15 GiB theo `free -h`, Ubuntu 24.04.4 LTS, dùng `compose.yaml`.
 
 Quy ước: mọi con số phải có trong `results/`. Ghi đường dẫn tệp và dòng (hoặc tham số) sau mỗi số. 3–5 trang, memo Phần E tối đa 1 trang.
 
@@ -90,4 +90,4 @@ Lựa chọn (pgvector trong Postgres sẵn có / Qdrant tách riêng / kết h�
 
 ## Ghi chú dùng AI
 
-Công cụ đã dùng, dùng vào việc gì, phần nào bạn tự kiểm lại bằng số đo: _(điền)_
+Dùng Codex để đọc đề và lập kế hoạch, chuẩn bị môi trường và dữ liệu, gỡ lỗi Docker hết dung lượng, chạy các phép đo A–C và ba lượt tập `churn`, rồi đối chiếu các tệp kết quả với yêu cầu của đề. Các số đo gốc do `lab.py` ghi trong `results/`.
