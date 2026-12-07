@@ -1,0 +1,93 @@
+{
+  "engine": "qd-int8",
+  "params": {
+    "ef": "64",
+    "oversampling": "1.5"
+  },
+  "load": {
+    "n": 4391,
+    "qps": 73.2,
+    "mean_ms": 166.6,
+    "p50_ms": 2.35,
+    "p95_ms": 4.05,
+    "p99_ms": 5.58,
+    "p99_ms_exact": 5.583034200000016,
+    "conc": 16,
+    "errors": 4,
+    "error_sample": [
+      "<_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.INTERNAL\n\tdetails = \"Service internal error: 1 of 1 read operations failed:\n  Timeout error: Operation 'fill query context' timed o",
+      "<_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.INTERNAL\n\tdetails = \"Service internal error: 1 of 1 read operations failed:\n  Timeout error: Operation 'fill query context' timed o",
+      "<_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.INTERNAL\n\tdetails = \"Service internal error: 1 of 1 read operations failed:\n  Timeout error: Operation 'search' timed out after 59."
+    ],
+    "littles_L": 12.2,
+    "server_cores": 0.04,
+    "throttled_pct": 0.0
+  },
+  "writes": {
+    "inserted": 35,
+    "customers_erased": 2,
+    "rows_erased": 4,
+    "target_inserts": 3000,
+    "target_erasures": 240,
+    "insert_lag": {
+      "p50_s": 0.054,
+      "p99_s": 60.104,
+      "max_s": 60.111,
+      "p99_s_exact": 60.104216210000004
+    },
+    "erasure_lag": {
+      "p50_s": 0.033,
+      "p99_s": 0.057,
+      "max_s": 0.058,
+      "p99_s_exact": 0.05703799007
+    }
+  },
+  "ghost_hits": 0,
+  "recall_after_churn": 0.9448,
+  "recall_after_churn_exact": 0.9448000000000001,
+  "stats_before": {
+    "disk_mb": 410.0,
+    "live_rows": 95000,
+    "indexed": 97083,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 155.9
+  },
+  "stats_after": {
+    "disk_mb": 409.0,
+    "live_rows": 95031,
+    "indexed": 97083,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 169.2
+  },
+  "timeline_p99": [
+    {
+      "t_s": 0.0,
+      "n": 4391,
+      "qps": 878.2,
+      "mean_ms": 166.6,
+      "p50_ms": 2.35,
+      "p95_ms": 4.05,
+      "p99_ms": 5.58
+    }
+  ],
+  "build": {},
+  "maintenance": {
+    "maintenance": "optimizer (auto vacuum/merge)",
+    "maintenance_s": 0.0
+  },
+  "stats_after_maintenance": {
+    "disk_mb": 409.0,
+    "live_rows": 95031,
+    "indexed": 97083,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 172.9
+  },
+  "recall_after_maintenance": 0.9448,
+  "restore": {
+    "maintenance": "optimizer (auto vacuum/merge)",
+    "maintenance_s": 0.0
+  }
+}
